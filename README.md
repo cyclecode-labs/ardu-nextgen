@@ -8,15 +8,13 @@ This is an independent program. The ArduPilot project neither publishes nor supp
 
 ## Status: alpha
 
-Version 0.1.0 is the first public build. Expect rough edges, and check what the program wrote before you fly.
+Version 0.1.1 is the current build; 0.1.0 was withdrawn. Expect rough edges, and check what the program wrote before you fly.
 
 **Take the propellers off before you connect the board.**
 
 ## Download
 
 Windows 10 or 11, 64-bit: take the installer from the [latest release](https://github.com/cyclecode-labs/ardu-nextgen/releases).
-
-Build 0.1.0 has been withdrawn. The next build will appear on the same page.
 
 The installer is not signed, so Windows SmartScreen warns about an unknown publisher. The release page gives the SHA-256 of the file.
 
