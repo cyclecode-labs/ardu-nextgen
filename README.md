@@ -4,6 +4,8 @@ A desktop configurator for flight controllers that run [ArduPilot](https://ardup
 
 This is an independent program. The ArduPilot project neither publishes nor supports it.
 
+![Overview: what is still missing before the first flight](images/overview.jpg)
+
 ## Status: alpha
 
 Version 0.1.0 is the first public build. Expect rough edges, and check what the program wrote before you fly.
@@ -29,6 +31,38 @@ The program tells you when a newer version is published (Help → Check for upda
 - Interface in English and Russian.
 
 A demo mode ("Try without a drone") runs a built-in simulator, so you can look around without a board.
+
+## Screenshots
+
+The screens below are in English; the connected "drone" is the built-in simulator, except for the flight log.
+
+### Vibration and step response from a flight log
+
+The log here is a real one: an 11-minute flight on ArduCopter 4.5.7, with gyro batch logging before and after the filters.
+
+The spectrum shows the gyro noise before the filters (dashed) and after them (solid). Below it, the same noise by throttle: a slanted band is the motors, a vertical band is a frame resonance. After the filters the bands should be gone.
+
+![Vibration spectrum before and after the filters, and noise by throttle](images/log-vibration.jpg)
+
+The program names the main vibration frequency, says where it comes from and which filter removes it. The step response is averaged over the stick moves found in the log.
+
+![Main vibration frequency and the step response](images/log-response.jpg)
+
+### Motor notch filter
+
+The chart draws what the notch lets through and compares it with what is on the board now. Moving the throttle slider shows how the notch follows the motors. Nothing is written until you press the button in the bar at the bottom.
+
+![Notch filter chart on the filters screen](images/filters-notch.jpg)
+
+### Starting values from the build
+
+Battery, motor KV and propeller size give the starting battery thresholds, filters and thrust curve.
+
+![Starting values from the build](images/build.jpg)
+
+### Connection
+
+![Connection screen](images/connect.jpg)
 
 ## What was checked on real hardware
 
