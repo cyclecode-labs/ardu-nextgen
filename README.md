@@ -16,6 +16,8 @@ Version 0.1.0 is the first public build. Expect rough edges, and check what the 
 
 Windows 10 or 11, 64-bit: take the installer from the [latest release](https://github.com/cyclecode-labs/ardu-nextgen/releases).
 
+Build 0.1.0 has been withdrawn. The next build will appear on the same page.
+
 The installer is not signed, so Windows SmartScreen warns about an unknown publisher. The release page gives the SHA-256 of the file.
 
 The program tells you when a newer version is published (Help → Check for updates). It does not download or install anything by itself.
@@ -83,6 +85,12 @@ Not checked on any real board yet:
 - a cable pulled out during a firmware write.
 
 Other boards and other vehicle types (Plane, Rover) were not tried. If you try one, please open an issue and say how it went.
+
+## Licence
+
+The program is free to use, for personal and commercial purposes. The source code is not published. It is provided as is, without warranty of any kind: see [LICENSE.md](LICENSE.md).
+
+Open-source components inside the program are listed in [THIRD-PARTY.md](THIRD-PARTY.md).
 
 ## Feedback
 
