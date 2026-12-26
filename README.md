@@ -8,7 +8,7 @@ This is an independent program. The ArduPilot project neither publishes nor supp
 
 ## Status: alpha
 
-Version 0.1.1 is the current build; 0.1.0 was withdrawn. Expect rough edges, and check what the program wrote before you fly.
+Version 0.1.2 is the current build; 0.1.0 and 0.1.1 were withdrawn. Expect rough edges, and check what the program wrote before you fly.
 
 **Take the propellers off before you connect the board.**
 
