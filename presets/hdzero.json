@@ -1,0 +1,30 @@
+{
+  "format": "ardunextgen-preset",
+  "version": 1,
+  "id": "hdzero",
+  "kind": "device",
+  "maker": "HDZero",
+  "model": "HDZero VTX",
+  "official": false,
+  "title": {
+    "ru": "HDZero",
+    "en": "HDZero"
+  },
+  "about": {
+    "ru": "Видео HDZero с данными полёта в очках. Провода RX и TX модуля идут на TX и RX выбранного порта, плюс общая земля.",
+    "en": "HDZero video with flight data in the goggles. The RX and TX wires of the module go to TX and RX of the chosen port, plus a common ground."
+  },
+  "inputs": [
+    "port"
+  ],
+  "values": {
+    "SERIAL{port}_PROTOCOL": 42,
+    "SERIAL{port}_BAUD": 115,
+    "OSD_TYPE": 5
+  },
+  "bits": {
+    "MSP_OPTIONS": {
+      "clear": 5
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "ardunextgen-preset",
+  "version": 1,
+  "id": "irc-tramp",
+  "kind": "device",
+  "maker": "ImmersionRC",
+  "model": "Tramp (Foxeer, iFlight)",
+  "official": false,
+  "title": {
+    "ru": "Аналог, IRC Tramp",
+    "en": "Analog, IRC Tramp"
+  },
+  "about": {
+    "ru": "Управление каналом и мощностью аналогового передатчика. Провод Tramp идёт на TX выбранного порта.",
+    "en": "Channel and power control of an analog transmitter. The Tramp wire goes to TX of the chosen port."
+  },
+  "inputs": [
+    "port"
+  ],
+  "values": {
+    "SERIAL{port}_PROTOCOL": 44,
+    "SERIAL{port}_BAUD": 9,
+    "VTX_ENABLE": 1,
+    "OSD_TYPE": 1
+  },
+  "bits": {
+    "SERIAL{port}_OPTIONS": {
+      "set": 4
+    }
+  }
+}

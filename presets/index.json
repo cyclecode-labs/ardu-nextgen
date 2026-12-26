@@ -1,0 +1,169 @@
+{
+  "format": "ardunextgen-preset-index",
+  "presets": [
+    {
+      "about": {
+        "en": "Air Unit and Vista with the first DJI goggles. The RX and TX wires of the module go to TX and RX of the chosen port, plus a common ground. Turn on Custom OSD in the goggles.",
+        "ru": "Air Unit и Vista с первыми очками DJI. Провода RX и TX модуля идут на TX и RX выбранного порта, плюс общая земля. В очках включите Custom OSD."
+      },
+      "count": 5,
+      "file": "dji-fpv-v1-v2.json",
+      "id": "dji-fpv-v1-v2",
+      "inputs": [
+        "port"
+      ],
+      "kind": "device",
+      "maker": "DJI",
+      "model": "FPV Air Unit, Caddx Vista",
+      "official": false,
+      "title": {
+        "en": "DJI FPV V1 / V2",
+        "ru": "DJI FPV V1 / V2"
+      }
+    },
+    {
+      "about": {
+        "en": "DJI video with flight data in the goggles. The RX and TX wires of the module go to TX and RX of the chosen port, plus a common ground. Turn on Custom OSD in the goggles if they have this item.",
+        "ru": "Видео DJI с данными полёта в очках. Провода RX и TX модуля идут на TX и RX выбранного порта, плюс общая земля. В очках включите Custom OSD, если такой пункт есть."
+      },
+      "count": 4,
+      "file": "dji-o3-o4.json",
+      "id": "dji-o3-o4",
+      "inputs": [
+        "port"
+      ],
+      "kind": "device",
+      "maker": "DJI",
+      "model": "O3 Air Unit, O4, O4 Pro",
+      "official": false,
+      "title": {
+        "en": "DJI O3 / O4",
+        "ru": "DJI O3 / O4"
+      }
+    },
+    {
+      "about": {
+        "en": "ESC temperature, current and voltage over the separate telemetry wire. It goes to RX of the chosen port.",
+        "ru": "Температура, ток и напряжение регуляторов по отдельному проводу телеметрии. Он идёт на RX выбранного порта."
+      },
+      "count": 2,
+      "file": "esc-telemetry-wire.json",
+      "id": "esc-telemetry-wire",
+      "inputs": [
+        "port"
+      ],
+      "kind": "esc",
+      "maker": "BLHeli_32, AM32",
+      "model": "Провод телеметрии",
+      "official": false,
+      "title": {
+        "en": "ESC telemetry over the wire",
+        "ru": "Телеметрия регуляторов по проводу"
+      }
+    },
+    {
+      "about": {
+        "en": "HDZero video with flight data in the goggles. The RX and TX wires of the module go to TX and RX of the chosen port, plus a common ground.",
+        "ru": "Видео HDZero с данными полёта в очках. Провода RX и TX модуля идут на TX и RX выбранного порта, плюс общая земля."
+      },
+      "count": 4,
+      "file": "hdzero.json",
+      "id": "hdzero",
+      "inputs": [
+        "port"
+      ],
+      "kind": "device",
+      "maker": "HDZero",
+      "model": "HDZero VTX",
+      "official": false,
+      "title": {
+        "en": "HDZero",
+        "ru": "HDZero"
+      }
+    },
+    {
+      "about": {
+        "en": "The flight tuning from the parameter file that ArduPilot keeps for this frame: PID, filters, response and motor thrust. The file was written for Copter 4.2 and a 6S battery. Its calibrations, battery, compass and ports are not taken (17 lines).",
+        "ru": "Настройка полёта из файла параметров, который лежит в ArduPilot для этой рамы: PID, фильтры, отклик и тяга моторов. Файл написан для Copter 4.2 и батареи 6S. Калибровки, батарея, компас и порты из него не взяты (17 строк)."
+      },
+      "count": 54,
+      "file": "iflight-chimera7.json",
+      "firmware": "4.2",
+      "id": "iflight-chimera7",
+      "kind": "drone",
+      "license": "GPL-3.0-or-later",
+      "maker": "iFlight",
+      "model": "Chimera7",
+      "official": false,
+      "series": [
+        "4.2"
+      ],
+      "title": {
+        "en": "iFlight Chimera7",
+        "ru": "iFlight Chimera7"
+      },
+      "vehicle": "Copter"
+    },
+    {
+      "about": {
+        "en": "Channel and power control of an analog transmitter. The Tramp wire goes to TX of the chosen port.",
+        "ru": "Управление каналом и мощностью аналогового передатчика. Провод Tramp идёт на TX выбранного порта."
+      },
+      "count": 5,
+      "file": "irc-tramp.json",
+      "id": "irc-tramp",
+      "inputs": [
+        "port"
+      ],
+      "kind": "device",
+      "maker": "ImmersionRC",
+      "model": "Tramp (Foxeer, iFlight)",
+      "official": false,
+      "title": {
+        "en": "Analog, IRC Tramp",
+        "ru": "Аналог, IRC Tramp"
+      }
+    },
+    {
+      "about": {
+        "en": "Channel and power control of an analog transmitter. The SmartAudio wire goes to TX of the chosen port.",
+        "ru": "Управление каналом и мощностью аналогового передатчика. Провод SmartAudio идёт на TX выбранного порта."
+      },
+      "count": 5,
+      "file": "smartaudio.json",
+      "id": "smartaudio",
+      "inputs": [
+        "port"
+      ],
+      "kind": "device",
+      "maker": "TBS",
+      "model": "SmartAudio (Unify, AKK, Rush)",
+      "official": false,
+      "title": {
+        "en": "Analog, SmartAudio",
+        "ru": "Аналог, SmartAudio"
+      }
+    },
+    {
+      "about": {
+        "en": "Walksnail video with flight data in the goggles. The RX and TX wires of the module go to TX and RX of the chosen port, plus a common ground. Choose the ArduPilot font in the goggles.",
+        "ru": "Видео Walksnail с данными полёта в очках. Провода RX и TX модуля идут на TX и RX выбранного порта, плюс общая земля. В очках выберите шрифт для ArduPilot."
+      },
+      "count": 4,
+      "file": "walksnail-avatar.json",
+      "id": "walksnail-avatar",
+      "inputs": [
+        "port"
+      ],
+      "kind": "device",
+      "maker": "Walksnail",
+      "model": "Avatar",
+      "official": false,
+      "title": {
+        "en": "Walksnail Avatar",
+        "ru": "Walksnail Avatar"
+      }
+    }
+  ],
+  "version": 1
+}

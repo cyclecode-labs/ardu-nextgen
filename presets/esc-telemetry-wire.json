@@ -1,0 +1,24 @@
+{
+  "format": "ardunextgen-preset",
+  "version": 1,
+  "id": "esc-telemetry-wire",
+  "kind": "esc",
+  "maker": "BLHeli_32, AM32",
+  "model": "Провод телеметрии",
+  "official": false,
+  "title": {
+    "ru": "Телеметрия регуляторов по проводу",
+    "en": "ESC telemetry over the wire"
+  },
+  "about": {
+    "ru": "Температура, ток и напряжение регуляторов по отдельному проводу телеметрии. Он идёт на RX выбранного порта.",
+    "en": "ESC temperature, current and voltage over the separate telemetry wire. It goes to RX of the chosen port."
+  },
+  "inputs": [
+    "port"
+  ],
+  "values": {
+    "SERIAL{port}_PROTOCOL": 16,
+    "SERIAL{port}_BAUD": 115
+  }
+}

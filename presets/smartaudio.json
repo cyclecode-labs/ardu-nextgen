@@ -1,0 +1,31 @@
+{
+  "format": "ardunextgen-preset",
+  "version": 1,
+  "id": "smartaudio",
+  "kind": "device",
+  "maker": "TBS",
+  "model": "SmartAudio (Unify, AKK, Rush)",
+  "official": false,
+  "title": {
+    "ru": "Аналог, SmartAudio",
+    "en": "Analog, SmartAudio"
+  },
+  "about": {
+    "ru": "Управление каналом и мощностью аналогового передатчика. Провод SmartAudio идёт на TX выбранного порта.",
+    "en": "Channel and power control of an analog transmitter. The SmartAudio wire goes to TX of the chosen port."
+  },
+  "inputs": [
+    "port"
+  ],
+  "values": {
+    "SERIAL{port}_PROTOCOL": 37,
+    "SERIAL{port}_BAUD": 4,
+    "VTX_ENABLE": 1,
+    "OSD_TYPE": 1
+  },
+  "bits": {
+    "SERIAL{port}_OPTIONS": {
+      "set": 4
+    }
+  }
+}

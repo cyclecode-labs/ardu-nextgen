@@ -1,0 +1,31 @@
+{
+  "format": "ardunextgen-preset",
+  "version": 1,
+  "id": "dji-o3-o4",
+  "kind": "device",
+  "maker": "DJI",
+  "model": "O3 Air Unit, O4, O4 Pro",
+  "official": false,
+  "title": {
+    "ru": "DJI O3 / O4",
+    "en": "DJI O3 / O4"
+  },
+  "about": {
+    "ru": "Видео DJI с данными полёта в очках. Провода RX и TX модуля идут на TX и RX выбранного порта, плюс общая земля. В очках включите Custom OSD, если такой пункт есть.",
+    "en": "DJI video with flight data in the goggles. The RX and TX wires of the module go to TX and RX of the chosen port, plus a common ground. Turn on Custom OSD in the goggles if they have this item."
+  },
+  "inputs": [
+    "port"
+  ],
+  "values": {
+    "SERIAL{port}_PROTOCOL": 42,
+    "SERIAL{port}_BAUD": 115,
+    "OSD_TYPE": 5
+  },
+  "bits": {
+    "MSP_OPTIONS": {
+      "set": 4,
+      "clear": 1
+    }
+  }
+}

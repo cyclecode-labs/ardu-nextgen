@@ -1,0 +1,30 @@
+{
+  "format": "ardunextgen-preset",
+  "version": 1,
+  "id": "walksnail-avatar",
+  "kind": "device",
+  "maker": "Walksnail",
+  "model": "Avatar",
+  "official": false,
+  "title": {
+    "ru": "Walksnail Avatar",
+    "en": "Walksnail Avatar"
+  },
+  "about": {
+    "ru": "Видео Walksnail с данными полёта в очках. Провода RX и TX модуля идут на TX и RX выбранного порта, плюс общая земля. В очках выберите шрифт для ArduPilot.",
+    "en": "Walksnail video with flight data in the goggles. The RX and TX wires of the module go to TX and RX of the chosen port, plus a common ground. Choose the ArduPilot font in the goggles."
+  },
+  "inputs": [
+    "port"
+  ],
+  "values": {
+    "SERIAL{port}_PROTOCOL": 42,
+    "SERIAL{port}_BAUD": 115,
+    "OSD_TYPE": 5
+  },
+  "bits": {
+    "MSP_OPTIONS": {
+      "clear": 5
+    }
+  }
+}
