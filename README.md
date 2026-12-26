@@ -91,12 +91,14 @@ Checked on one board, a Holybro Kakute H7 Mini with ArduCopter 4.6.3 and 4.7.3:
 - writing parameters, with refusals for values outside the allowed range;
 - backups and a staged restore;
 - installing firmware: the same version, an update and a downgrade;
-- entering the bootloader and starting the firmware again.
+- entering the bootloader and starting the firmware again;
+- on a drone with this board and 4.7.3: the sensor calibrations, the receiver with the sticks moved and calibrated, a port and a flight mode changed, a preset written to the board.
 
 Not checked on any real board yet:
 
 - the first installation over DFU on a board that comes with Betaflight or INAV;
 - rebooting an ArduPilot board into DFU;
+- running a motor from the motors screen;
 - relays;
 - compass mounting and declination;
 - a cable pulled out during a firmware write.
