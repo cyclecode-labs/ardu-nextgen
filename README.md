@@ -8,7 +8,7 @@ This is an independent program. The ArduPilot project neither publishes nor supp
 
 ## Status: alpha
 
-Version 0.1.2 is the current build; 0.1.0 and 0.1.1 were withdrawn. Expect rough edges, and check what the program wrote before you fly.
+Version 0.1.3 is the current build; 0.1.0 and 0.1.1 were withdrawn. Expect rough edges, and check what the program wrote before you fly.
 
 **Take the propellers off before you connect the board.**
 
@@ -27,7 +27,8 @@ The program tells you when a newer version is published (Help → Check for upda
 - Writes parameters only after the full list is loaded, checks every value against the parameter descriptions of the firmware version, saves a backup first and reads the value back.
 - Installs official ArduPilot builds through the board's bootloader and shows which parameters the new firmware changed.
 - Keeps a profile for every drone: backups, logs and a history of what was done.
-- Reads flight logs and draws the step response and the vibration spectrum for PID and filter tuning.
+- Reads flight logs and draws the step response and the vibration spectrum for PID and filter tuning, and measures the hover throttle.
+- Presets in its own format: response presets, your own saved settings, and a shared catalogue of device presets kept in this repository under `presets/`.
 - Interface in English and Russian.
 
 A demo mode ("Try without a drone") runs a built-in simulator, so you can look around without a board.
@@ -44,9 +45,9 @@ The spectrum shows the gyro noise before the filters (dashed) and after them (so
 
 ![Vibration spectrum before and after the filters, and noise by throttle](images/log-vibration.jpg)
 
-The program names the main vibration frequency, says where it comes from and which filter removes it. The step response is averaged over the stick moves found in the log.
+The step response is averaged over the stick moves found in the log, separately for roll, pitch and yaw.
 
-![Main vibration frequency and the step response](images/log-response.jpg)
+![Step response from the log](images/log-response.jpg)
 
 ### Motor notch filter
 
@@ -54,11 +55,29 @@ The chart draws what the notch lets through and compares it with what is on the 
 
 ![Notch filter chart on the filters screen](images/filters-notch.jpg)
 
+This picture is from an earlier build: the top bar and the menu look different now.
+
 ### Starting values from the build
 
-Battery, motor KV and propeller size give the starting battery thresholds, filters and thrust curve.
+Battery, motor KV and propeller size give the starting battery thresholds, filters and thrust curve. The numbers on the right are estimates worked out from the build.
 
 ![Starting values from the build](images/build.jpg)
+
+### Motors
+
+The drawing follows the chosen frame: motor numbers and spin directions. A motor is run by clicking it, after the propellers are confirmed removed.
+
+![Motors screen](images/motors.jpg)
+
+### Receiver
+
+![Receiver screen](images/receiver.jpg)
+
+### Presets
+
+A preset only fills in changes; they reach the drone through the usual write step. Device presets come from the catalogue in this repository and are marked official or unofficial.
+
+![Presets screen](images/presets.jpg)
 
 ### Connection
 
