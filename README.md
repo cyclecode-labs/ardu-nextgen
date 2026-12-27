@@ -8,15 +8,17 @@ This is an independent program. The ArduPilot project neither publishes nor supp
 
 ## Status: alpha
 
-Version 0.1.3 is the current build; 0.1.0 and 0.1.1 were withdrawn. Expect rough edges, and check what the program wrote before you fly.
+Version 0.1.4 is the current build; the earlier builds were withdrawn. Expect rough edges, and check what the program wrote before you fly.
 
 **Take the propellers off before you connect the board.**
 
 ## Download
 
-Windows 10 or 11, 64-bit: take the installer from the [latest release](https://github.com/cyclecode-labs/ardu-nextgen/releases).
+Windows 10 or 11, 64-bit: take the installer from the [latest release](https://github.com/cyclecode-labs/ardu-nextgen/releases). The same page has a portable copy: an archive that is unpacked anywhere, installs nothing and keeps its data in a folder beside the program.
 
-The installer is not signed, so Windows SmartScreen warns about an unknown publisher. The release page gives the SHA-256 of the file.
+Neither file is signed, so Windows SmartScreen warns about an unknown publisher. The release page gives the SHA-256 of both files.
+
+At the first start the program shows its licence agreement and works only after it is accepted.
 
 The program tells you when a newer version is published (Help → Check for updates). It does not download or install anything by itself.
 
